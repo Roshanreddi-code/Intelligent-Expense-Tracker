@@ -4,6 +4,7 @@ An upgraded, machine-learning-assisted personal expense tracking and analytics w
 
 This repository (`Enhanced_Expense_Tracker`) builds upon the Version 1.0 baseline (`Expense-Tracker-main`) by adding automated expense category suggestions, monthly spending trend forecasting, budget threshold monitoring, statistical anomaly detection, demo data seeding, automated `pytest` coverage, and GitHub Actions CI.
 
+Original software repository: https://github.com/TanyaNtombi/Expense-Tracker 
 ---
 
 ## Application Screenshots (Version 2.0)
