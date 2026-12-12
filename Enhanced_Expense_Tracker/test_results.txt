@@ -1,0 +1,26 @@
+[1m============================= test session starts =============================[0m
+platform win32 -- Python 3.13.9, pytest-8.4.2, pluggy-1.5.0 -- C:\ProgramData\anaconda3\python.exe
+cachedir: .pytest_cache
+rootdir: D:\ExpenseTracker_Coursework\Enhanced_Expense_Tracker
+plugins: cov-7.1.0, anyio-4.10.0
+[1mcollecting ... [0mcollected 8 items
+
+test_intelligence.py::test_category [32mPASSED[0m[32m                               [ 12%][0m
+test_intelligence.py::test_unknown [32mPASSED[0m[32m                                [ 25%][0m
+test_intelligence.py::test_empty [32mPASSED[0m[32m                                  [ 37%][0m
+test_intelligence.py::test_forecast [32mPASSED[0m[32m                               [ 50%][0m
+test_intelligence.py::test_insufficient [32mPASSED[0m[32m                           [ 62%][0m
+test_intelligence.py::test_budget [32mPASSED[0m[32m                                 [ 75%][0m
+test_intelligence.py::test_anomaly [32mPASSED[0m[32m                                [ 87%][0m
+test_intelligence.py::test_database_integration [32mPASSED[0m[32m                   [100%][0m
+
+=============================== tests coverage ================================
+_______________ coverage: platform win32, python 3.13.9-final-0 _______________
+
+Name              Stmts   Miss  Cover   Missing
+-----------------------------------------------
+database.py          57     28    51%   53-76, 78-92, 111-127
+intelligence.py      45      2    96%   30-31
+-----------------------------------------------
+TOTAL               102     30    71%
+[32m============================== [32m[1m8 passed[0m[32m in 4.30s[0m[32m ==============================[0m

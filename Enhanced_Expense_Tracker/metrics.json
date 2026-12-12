@@ -1,0 +1,10 @@
+{
+  "synthetic_classification_accuracy": 0.9375,
+  "synthetic_forecast": {
+    "prediction": 900.0000000000002,
+    "mae": 1.1368683772161603e-13,
+    "rmse": 1.4676907639293468e-13,
+    "baseline_mae": 100.0,
+    "test_months": 3
+  }
+}
